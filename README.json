@@ -102,7 +102,7 @@
                 "language": "C",
                 "license": "MIT",
                 "last_commit": "2026-10-05T04:34:09Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "SKGleba",
                 "repo": "enso_ex",
                 "stars": 237,
@@ -390,7 +390,7 @@
                 "open_issues": 88,
                 "owner": "blastrock",
                 "repo": "pkgj",
-                "stars": 1346,
+                "stars": 1348,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:45.469Z"
@@ -432,7 +432,7 @@
                 "open_issues": 6,
                 "owner": "Rinnegatamante",
                 "repo": "VitaDB-Downloader",
-                "stars": 327,
+                "stars": 329,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:45.469Z"
@@ -860,8 +860,8 @@
                 "id": 150459712,
                 "language": "Assembly",
                 "license": "GPL-3.0",
-                "last_commit": "2026-08-18T20:06:55Z",
-                "open_issues": 104,
+                "last_commit": "2026-12-01T18:46:51Z",
+                "open_issues": 106,
                 "owner": "Cpasjuste",
                 "repo": "pemu",
                 "stars": 532,
@@ -881,11 +881,11 @@
                 "id": 2695844,
                 "language": "Shell",
                 "license": "MIT",
-                "last_commit": "2026-11-27T16:09:05Z",
-                "open_issues": 117,
+                "last_commit": "2026-12-02T05:08:08Z",
+                "open_issues": 116,
                 "owner": "libretro",
                 "repo": "libretro-super",
-                "stars": 476,
+                "stars": 477,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:45.469Z"
@@ -986,7 +986,7 @@
                 "language": "Rust",
                 "license": "GPL-3.0",
                 "last_commit": "2026-07-21T21:54:31Z",
-                "open_issues": 83,
+                "open_issues": 84,
                 "owner": "Grarak",
                 "repo": "DSVita",
                 "stars": 541,
@@ -1047,7 +1047,7 @@
                 "open_issues": 869,
                 "owner": "mgba-emu",
                 "repo": "mgba",
-                "stars": 7647,
+                "stars": 7652,
                 "topics": [
                   "emulator",
                   "game-boy",
@@ -1291,8 +1291,8 @@
                 "id": 976168502,
                 "language": "C++",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-11-30T06:22:13Z",
-                "open_issues": 53,
+                "last_commit": "2026-12-02T07:15:48Z",
+                "open_issues": 55,
                 "owner": "ScratchEverywhere",
                 "repo": "ScratchEverywhere",
                 "stars": 547,
@@ -1491,11 +1491,11 @@
                 "id": 65408453,
                 "language": "Java",
                 "license": "MPL-2.0",
-                "last_commit": "2026-12-01T05:38:27Z",
+                "last_commit": "2026-12-02T07:04:19Z",
                 "open_issues": 41,
                 "owner": "SquirrelJME",
                 "repo": "SquirrelJME",
-                "stars": 336,
+                "stars": 337,
                 "topics": [
                   "c",
                   "compiler",
@@ -1581,7 +1581,7 @@
                 "open_issues": 19,
                 "owner": "Rinnegatamante",
                 "repo": "yoyoloader_vita",
-                "stars": 215,
+                "stars": 216,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:45.469Z"
@@ -1647,11 +1647,11 @@
                 "id": 1380273847,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T11:53:00Z",
+                "last_commit": "2026-12-02T11:48:04Z",
                 "open_issues": 3,
                 "owner": "devwithzachary",
                 "repo": "LinuxOnVita",
-                "stars": 98,
+                "stars": 99,
                 "topics": []
               },
               "first_seen": "2026-09-29T02:36:27.874Z"
@@ -2317,7 +2317,7 @@
                 "open_issues": 1,
                 "owner": "bythos14",
                 "repo": "kubridge",
-                "stars": 55,
+                "stars": 56,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:45.469Z"
@@ -2856,8 +2856,8 @@
                 "id": 590539813,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2026-11-23T09:19:35Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-02T15:45:14Z",
+                "open_issues": 5,
                 "owner": "isage",
                 "repo": "vixen",
                 "stars": 31,
@@ -3933,11 +3933,11 @@
                 "id": 652522172,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T23:41:27Z",
-                "open_issues": 62,
+                "last_commit": "2026-12-02T18:05:03Z",
+                "open_issues": 60,
                 "owner": "dragonflylee",
                 "repo": "switchfin",
-                "stars": 915,
+                "stars": 916,
                 "topics": [
                   "jellyfin",
                   "jellyfin-client",
@@ -3989,10 +3989,10 @@
                 "language": "C++",
                 "license": "GPL-3.0",
                 "last_commit": "2026-10-31T14:00:15Z",
-                "open_issues": 135,
+                "open_issues": 136,
                 "owner": "xfangfang",
                 "repo": "wiliwili",
-                "stars": 5796,
+                "stars": 5807,
                 "topics": [
                   "bilibili",
                   "mpv",
@@ -4175,7 +4175,7 @@
                 "language": "Rust",
                 "license": "MPL-2.0",
                 "last_commit": "2026-11-26T02:35:21Z",
-                "open_issues": 13,
+                "open_issues": 14,
                 "owner": "OpenCloudGaming",
                 "repo": "OpenNOW-vita",
                 "stars": 65,
@@ -4212,7 +4212,7 @@
                 "open_issues": 17,
                 "owner": "Electry",
                 "repo": "PSVshell",
-                "stars": 331,
+                "stars": 332,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:45.469Z"
@@ -4254,7 +4254,7 @@
                 "open_issues": 1,
                 "owner": "GrapheneCt",
                 "repo": "CapUnlocker",
-                "stars": 91,
+                "stars": 92,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:45.469Z"
@@ -4672,8 +4672,8 @@
                 "id": 496411753,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-25T11:59:40Z",
-                "open_issues": 7,
+                "last_commit": "2026-12-02T11:54:29Z",
+                "open_issues": 8,
                 "owner": "bucanero",
                 "repo": "apollo-vita",
                 "stars": 136,
@@ -4779,7 +4779,7 @@
                 "open_issues": 2,
                 "owner": "junminlee2004",
                 "repo": "GR544P",
-                "stars": 46,
+                "stars": 47,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:45.469Z"
@@ -4981,7 +4981,7 @@
                 "open_issues": 2,
                 "owner": "TheOfficialFloW",
                 "repo": "gtasa_vita",
-                "stars": 475,
+                "stars": 476,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:45.469Z"
@@ -5068,11 +5068,11 @@
                 "id": 159952950,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-11-28T09:19:28Z",
+                "last_commit": "2026-12-02T04:06:39Z",
                 "open_issues": 34,
                 "owner": "Saramagrean",
                 "repo": "CWCheat-Database-Plus-",
-                "stars": 857,
+                "stars": 859,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:45.469Z"
@@ -5711,8 +5711,8 @@
                 "id": 77183443,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2020-12-21T21:10:45Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-02T17:28:14Z",
+                "open_issues": 0,
                 "owner": "devnoname120",
                 "repo": "RegistryEditorMOD",
                 "stars": 29,
@@ -5783,11 +5783,11 @@
                 "id": 41215835,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T08:11:05Z",
-                "open_issues": 298,
+                "last_commit": "2026-12-02T09:12:28Z",
+                "open_issues": 302,
                 "owner": "HandBrake",
                 "repo": "HandBrake",
-                "stars": 25194,
+                "stars": 25216,
                 "topics": [
                   "gplv2",
                   "multi-platform",
@@ -6203,7 +6203,7 @@
                 "open_issues": 12,
                 "owner": "hatoving",
                 "repo": "gms-vita-old-instructions",
-                "stars": 19,
+                "stars": 20,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:45.469Z"
@@ -6327,7 +6327,7 @@
                 "open_issues": 0,
                 "owner": "Abdess",
                 "repo": "retrobios",
-                "stars": 7808,
+                "stars": 7817,
                 "topics": [
                   "batocera",
                   "bios",
@@ -6393,8 +6393,8 @@
                 "id": 130765034,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2026-12-01T09:07:37Z",
-                "open_issues": 3403,
+                "last_commit": "2026-12-02T16:55:01Z",
+                "open_issues": 3405,
                 "owner": "Vita3K",
                 "repo": "compatibility",
                 "stars": 204,
@@ -6509,7 +6509,7 @@
                 "open_issues": 696,
                 "owner": "Rinnegatamante",
                 "repo": "Android2Vita-Candidate-Ports-List",
-                "stars": 210,
+                "stars": 211,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:45.469Z"
@@ -6545,7 +6545,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:55:53.588Z",
+    "last_updated": "2026-12-02T18:17:55.488Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of awesome stuff for PlayStation Vita",
